@@ -5,7 +5,7 @@
 
 int main()
 {
-    sf::RenderWindow window(sf::VideoMode({ WINDOW_W, WINDOW_H }), "SFML works!");
+    sf::RenderWindow window(sf::VideoMode({ WINDOW_W, WINDOW_H }), WINDOW_TITLE);
     sf::CircleShape shape(100.f);
     shape.setFillColor(sf::Color::Green);
     Vec2i A;
