@@ -1,6 +1,7 @@
 #include <SFML/Graphics.hpp>
 #include "config.h"
 #include "Vec2.h"
+#include "Direction.h"
 
 int main()
 {
@@ -18,6 +19,12 @@ int main()
     LOG(C.x << "+Operator x");
     LOG(C.y << "+Operator y");
     LOG(isEqual << "Equal Operator");
+    
+    Vec2i p;
+    p.x = 1;
+    p.y = 2;
+    Vec2i q = p + p;
+    LOG("q: x" << q.x << "y:" << q.y);
 
 
     
