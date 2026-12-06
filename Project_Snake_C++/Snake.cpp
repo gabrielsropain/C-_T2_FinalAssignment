@@ -4,3 +4,20 @@ Vec2i Snake::nextHead() {
 	return body.front() + DirectionToAValue(dir);
 }
 
+
+void Snake::SnakePainting(sf::RenderWindow& window) {
+	for (int amount = 0; amount < body.size(); ++amount) {
+		sf::CircleShape circle(CELL_SIZE / 2);
+		if (amount == 0) {
+			circle.setFillColor(sf::Color::Red);
+		}
+		else {
+			circle.setFillColor(sf::Color::Cyan);
+		}
+		float x = static_cast<float>(body[amount].x);
+		float y = static_cast<float>(body[amount].y);
+		circle.setPosition({ x * CELL_SIZE, y * CELL_SIZE });
+		window.draw(circle);
+
+	}
+}

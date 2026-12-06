@@ -3,11 +3,12 @@
 #include "Vec2.h"
 #include "Direction.h"
 #include "Board.h"
+#include "Snake.h"
 
 int main()
 {
     Board B;
-
+    Snake Snake;
 
 
     sf::RenderWindow window(sf::VideoMode({ WINDOW_W, WINDOW_H }), WINDOW_TITLE);
@@ -26,6 +27,7 @@ int main()
 
         window.clear();
         B.BoardCreation(window);
+        Snake.SnakePainting(window);
         //window.draw(shape);
         window.display();
     }
