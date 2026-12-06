@@ -27,6 +27,8 @@ public:
 
 	Vec2i nextHead();
 
+	void Step();
+
 	void SnakePainting(sf::RenderWindow& window);
 };
 

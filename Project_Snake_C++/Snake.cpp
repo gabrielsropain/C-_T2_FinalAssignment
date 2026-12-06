@@ -21,3 +21,13 @@ void Snake::SnakePainting(sf::RenderWindow& window) {
 
 	}
 }
+
+void Snake::Step() {
+	body.push_front(nextHead());
+	if (grow > 0) {
+		grow -= 1;
+	}
+	else {
+		body.pop_back();
+	}
+}

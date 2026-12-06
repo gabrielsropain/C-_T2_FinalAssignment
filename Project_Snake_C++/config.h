@@ -9,7 +9,7 @@
 #define WINDOW_W (GRID_W * CELL_SIZE)
 #define WINDOW_H (GRID_H * CELL_SIZE)
 #define CELL_AMOUNT 400
-#define TICK_SECONDS 0.12f
+#define TICK_SECONDS 0.3f
 #define WINDOW_TITLE "Snake"
 #ifdef _DEBUG
 #define LOG(msg) (std::cout << "[" << __FILE__ << ":" << __LINE__ << "] " << msg << '\n')
