@@ -159,6 +159,7 @@
     <ClCompile Include="ScoreManager.cpp" />
     <ClCompile Include="Settings.cpp" />
     <ClCompile Include="SettingsState.cpp" />
+    <ClCompile Include="Snake.cpp" />
     <ClCompile Include="Vec2.h" />
   </ItemGroup>
   <ItemGroup>
@@ -191,6 +192,7 @@
     <ClInclude Include="ScoreManager.h" />
     <ClInclude Include="Settings.h" />
     <ClInclude Include="SettingsState.h" />
+    <ClInclude Include="Snake.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
