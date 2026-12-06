@@ -37,6 +37,9 @@
     <Filter Include="Source Files\SnakeGame\effects">
       <UniqueIdentifier>{02479d5a-15d9-4096-a209-cfbfdd97caef}</UniqueIdentifier>
     </Filter>
+    <Filter Include="Source Files\SnakeGame\entities">
+      <UniqueIdentifier>{e8227949-c729-4693-bc7a-7327c17d9f9c}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="main.cpp">
@@ -89,6 +92,9 @@
     </ClCompile>
     <ClCompile Include="SettingsState.cpp">
       <Filter>Source Files\SnakeGame\states</Filter>
+    </ClCompile>
+    <ClCompile Include="Board.cpp">
+      <Filter>Source Files\SnakeGame\entities</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
@@ -171,6 +177,9 @@
     </ClInclude>
     <ClInclude Include="SettingsState.h">
       <Filter>Source Files\SnakeGame\states</Filter>
+    </ClInclude>
+    <ClInclude Include="Board.h">
+      <Filter>Source Files\SnakeGame\entities</Filter>
     </ClInclude>
   </ItemGroup>
 </Project>

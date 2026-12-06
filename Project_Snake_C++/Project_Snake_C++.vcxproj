@@ -143,6 +143,7 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include="AudioPlayer.cpp" />
+    <ClCompile Include="Board.cpp" />
     <ClCompile Include="FoodFactory.cpp" />
     <ClCompile Include="Game.h\Game.cpp" />
     <ClCompile Include="GameOverState.cpp" />
@@ -166,6 +167,7 @@
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="AudioPlayer.h" />
+    <ClInclude Include="Board.h" />
     <ClInclude Include="config.h" />
     <ClInclude Include="Direction.h" />
     <ClInclude Include="flags.h" />

@@ -4,8 +4,9 @@
 
 //sf::Font font("arial.ttf");
 class Board {
+public: 
 
-	void Window(sf::RenderWindows& window)
+	void BoardCreation(sf::RenderWindow& window);
 
 
 };
