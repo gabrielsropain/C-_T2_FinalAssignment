@@ -111,13 +111,16 @@
       <PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
       <ConformanceMode>true</ConformanceMode>
       <LanguageStandard>stdcpp17</LanguageStandard>
-      <AdditionalIncludeDirectories>C:\Users\gabri\OneDrive\Escritorio\VFS\C++2\A_Final_C++\SFML-3.0.0-windows-vc17-64-bit\SFML-3.0.0\include</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>
+      </AdditionalIncludeDirectories>
     </ClCompile>
     <Link>
       <SubSystem>Console</SubSystem>
       <GenerateDebugInformation>true</GenerateDebugInformation>
-      <AdditionalLibraryDirectories>C:\Users\gabri\OneDrive\Escritorio\VFS\C++2\A_Final_C++\SFML-3.0.0-windows-vc17-64-bit\SFML-3.0.0\lib</AdditionalLibraryDirectories>
-      <AdditionalDependencies>$(CoreLibraryDependencies);"C:\Users\gabri\OneDrive\Escritorio\VFS\C++2\A_Final_C++\SFML-3.0.0-windows-vc17-64-bit\SFML-3.0.0\lib\sfml-graphics-d.lib";"C:\Users\gabri\OneDrive\Escritorio\VFS\C++2\A_Final_C++\SFML-3.0.0-windows-vc17-64-bit\SFML-3.0.0\lib\sfml-window-d.lib";"C:\Users\gabri\OneDrive\Escritorio\VFS\C++2\A_Final_C++\SFML-3.0.0-windows-vc17-64-bit\SFML-3.0.0\lib\sfml-system-d.lib";%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>
+      </AdditionalLibraryDirectories>
+      <AdditionalDependencies>
+      </AdditionalDependencies>
     </Link>
     <Manifest>
       <EnableSegmentHeap>true</EnableSegmentHeap>
