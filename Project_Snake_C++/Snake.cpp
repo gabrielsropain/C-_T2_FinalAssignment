@@ -23,6 +23,7 @@ void Snake::SnakePainting(sf::RenderWindow& window) {
 }
 
 void Snake::Step() {
+	dir = askedDir;
 	body.push_front(nextHead());
 	if (grow > 0) {
 		grow -= 1;
@@ -30,4 +31,11 @@ void Snake::Step() {
 	else {
 		body.pop_back();
 	}
+}
+
+void Snake::turn(Direction newDir) {
+	if (newDir == !dir) return;
+
+	askedDir = newDir;
+	
 }

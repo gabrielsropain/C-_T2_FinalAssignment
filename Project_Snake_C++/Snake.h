@@ -8,6 +8,7 @@
 class Snake {
 public:
 	Direction dir = Direction::RIGHT;
+	Direction askedDir = Direction::RIGHT;
 	Vec2i headOfTheSnake; 
 	
 	std::deque<Vec2i> body;
@@ -26,6 +27,8 @@ public:
 	}
 
 	Vec2i nextHead();
+
+	void turn(Direction newDir);
 
 	void Step();
 
