@@ -99,6 +99,9 @@
     <ClCompile Include="Snake.cpp">
       <Filter>Source Files\SnakeGame\entities</Filter>
     </ClCompile>
+    <ClCompile Include="Food.cpp">
+      <Filter>Source Files\SnakeGame\entities</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <None Include="leaderborad.json">
@@ -185,6 +188,9 @@
       <Filter>Source Files\SnakeGame\entities</Filter>
     </ClInclude>
     <ClInclude Include="Snake.h">
+      <Filter>Source Files\SnakeGame\entities</Filter>
+    </ClInclude>
+    <ClInclude Include="Food.h">
       <Filter>Source Files\SnakeGame\entities</Filter>
     </ClInclude>
   </ItemGroup>

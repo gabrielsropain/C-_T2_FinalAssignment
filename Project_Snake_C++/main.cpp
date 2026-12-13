@@ -4,6 +4,7 @@
 #include "Direction.h"
 #include "Board.h"
 #include "Snake.h"
+#include "Food.h"
 
 int main()
 {
@@ -11,6 +12,7 @@ int main()
     Board B; 
     //The Snake itself
     Snake snake;
+    Food food;
     //The Window that is going to be used
     sf::RenderWindow window(sf::VideoMode({ WINDOW_W, WINDOW_H }), WINDOW_TITLE);
     //The timer which is going to be used for the "update"
@@ -52,6 +54,7 @@ int main()
         window.clear();
         B.BoardCreation(window);
         snake.SnakePainting(window);
+        food.FoodPainting(window);
         window.display();
     }
 
