@@ -39,6 +39,9 @@ int main()
                     snake.turn(Direction::LEFT);
                 }
             }
+
+           
+            
         }
 
         //Update
@@ -47,7 +50,12 @@ int main()
         if (timer >= TICK_SECONDS) {
             snake.Step();
             
+            if (snake.body.front() == food.foodPosition ) {
+                snake.grow += 1;
+                food.RandomCell();
+            }
             timer -= TICK_SECONDS;
+
         }
 
         //The creation of the board, the snake and others.
@@ -55,6 +63,7 @@ int main()
         B.BoardCreation(window);
         snake.SnakePainting(window);
         food.FoodPainting(window);
+
         window.display();
     }
 

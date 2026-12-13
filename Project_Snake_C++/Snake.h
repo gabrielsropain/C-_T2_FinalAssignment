@@ -9,12 +9,13 @@ class Snake {
 public:
 	Direction dir = Direction::RIGHT;
 	Direction askedDir = Direction::RIGHT;
-	Vec2i headOfTheSnake; 
+	
 	
 	std::deque<Vec2i> body;
 	int grow = 0;
 
 	Snake() {
+		Vec2i headOfTheSnake;
 		headOfTheSnake.x = GRID_W / 2;
 		headOfTheSnake.y = GRID_H / 2;
 		Vec2i middleOfTheSnake = headOfTheSnake; 
