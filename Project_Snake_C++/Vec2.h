@@ -23,7 +23,7 @@ struct Vec2 {
 		c.y = y * k;
 			return c;
 	}
-	bool operator== (Vec2<T> b) {
+	 bool operator== (Vec2<T> b) const{
 		if (x == b.x && y == b.y) {
 			return true;
 		}

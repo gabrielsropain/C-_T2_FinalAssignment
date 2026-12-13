@@ -3,18 +3,18 @@
 #include "Vec2.h"
 #include <SFML/Graphics.hpp>
 #include <random>
+#include "Snake.h"
+#include <deque>
 
 
-class Food {
+class Food 
+{
 public: 
 	Vec2i foodPosition; 
 
-	Food() {
-		RandomCell();
-	}
 	void FoodPainting(sf::RenderWindow& window);
 
-	void RandomCell();
+	void RandomCell(const std::deque<Vec2i>& body);
 
 
 };

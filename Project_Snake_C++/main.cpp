@@ -18,6 +18,7 @@ int main()
     //The timer which is going to be used for the "update"
     float timer = 0.0f;
     sf::Clock dt;
+    food.RandomCell(snake.body);
     while (window.isOpen())
     {
         while (const std::optional event = window.pollEvent())
@@ -49,10 +50,9 @@ int main()
         timer += time.asSeconds();
         if (timer >= TICK_SECONDS) {
             snake.Step();
-            
             if (snake.body.front() == food.foodPosition ) {
                 snake.grow += 1;
-                food.RandomCell();
+                food.RandomCell(snake.body);
             }
             timer -= TICK_SECONDS;
 
@@ -63,6 +63,7 @@ int main()
         B.BoardCreation(window);
         snake.SnakePainting(window);
         food.FoodPainting(window);
+
 
         window.display();
     }
