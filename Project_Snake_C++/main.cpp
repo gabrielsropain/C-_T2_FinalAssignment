@@ -20,6 +20,18 @@ int main()
     sf::Clock dt;
     food.RandomCell(snake.body);
     bool isColliding = false;
+    sf::Font font;
+
+    if (!font.openFromFile("PressStart2P-Regular.ttf")) {
+        LOG("No font");
+    }
+
+    font.setSmooth(false);
+
+    sf::Text text(font, "GAME OVER", 24);
+    text.setFillColor(sf::Color::White);
+    text.setPosition({ 200.f, 200.f });
+    
     while (window.isOpen())
     {
         while (const std::optional event = window.pollEvent())
@@ -73,13 +85,18 @@ int main()
 
         }
 
+        
+
+
         //The creation of the board, the snake and others.
         window.clear();
         B.BoardCreation(window);
         snake.SnakePainting(window);
         food.FoodPainting(window);
 
-
+        if (isColliding) {
+            window.draw(text);
+        }
         window.display();
     }
 
