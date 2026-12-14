@@ -5,7 +5,7 @@ Vec2i Snake::nextHead() {
 }
 
 
-void Snake::SnakePainting(sf::RenderWindow& window) {
+void Snake::SnakePainting(sf::RenderWindow& window, float t) {
 	for (int amount = 0; amount < body.size(); ++amount) {
 		sf::CircleShape circle(CELL_SIZE / 2);
 		if (amount == 0) {
@@ -14,15 +14,18 @@ void Snake::SnakePainting(sf::RenderWindow& window) {
 		else {
 			circle.setFillColor(sf::Color(40, 160, 75));
 		}
-		float x = static_cast<float>(body[amount].x);
-		float y = static_cast<float>(body[amount].y);
-		circle.setPosition({ x * CELL_SIZE, y * CELL_SIZE });
+		Vec2i b = body[amount];
+		Vec2i a = (amount < prevBody.size()) ? prevBody[amount] : body[amount];
+		float x = (a.x + (b.x - a.x) * t) * CELL_SIZE;
+		float y = (a.y + (b.y - a.y) * t) * CELL_SIZE;
+		circle.setPosition({ x, y });
 		window.draw(circle);
 
 	}
 }
 
 void Snake::Step() {
+	prevBody = body;
 	dir = askedDir;
 	body.push_front(nextHead());
 	if (grow > 0) {

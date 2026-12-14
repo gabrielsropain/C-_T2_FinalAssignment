@@ -5,6 +5,7 @@
 #include "Board.h"
 #include "Snake.h"
 #include "Food.h"
+#include "MathUtils.h"
 
 int main()
 {
@@ -79,7 +80,9 @@ int main()
         timer += time.asSeconds();
         if (timer >= TICK_SECONDS && isColliding != true) {
             
+            
             snake.Step();
+            
 
             if (snake.body.front() == food.foodPosition ) {
                 snake.grow += 1;
@@ -102,12 +105,16 @@ int main()
         }
 
         
-
+        
 
         //The creation of the board, the snake and others.
         window.clear(sf::Color(45, 50, 60));
         B.BoardCreation(window);
-        snake.SnakePainting(window);
+        float t = timer / TICK_SECONDS;
+        if (t > 1.0f || isColliding) {
+            t = 1.0f;
+        }
+        snake.SnakePainting(window, t);
         food.FoodPainting(window);
 
         if (isColliding) {

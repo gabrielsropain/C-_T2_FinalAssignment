@@ -9,7 +9,7 @@ class Snake {
 public:
 	Direction dir = Direction::RIGHT;
 	Direction askedDir = Direction::RIGHT;
-	
+	std::deque<Vec2i> prevBody;
 	
 	std::deque<Vec2i> body;
 	int grow = 0;
@@ -25,7 +25,10 @@ public:
 		body.push_back(headOfTheSnake);
 		body.push_back(middleOfTheSnake);
 		body.push_back(tailOfTheSnake);
+		prevBody = body;
 	}
+
+	
 
 	Vec2i nextHead();
 
@@ -33,7 +36,7 @@ public:
 
 	void Step();
 
-	void SnakePainting(sf::RenderWindow& window);
+	void SnakePainting(sf::RenderWindow& window, float t);
 
 	bool HitSelf();
 };

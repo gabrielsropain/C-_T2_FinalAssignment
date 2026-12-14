@@ -2,6 +2,7 @@
 
 void Food::FoodPainting(sf::RenderWindow& window) {
 	sf::CircleShape octagon(CELL_SIZE / 2);
+	octagon.setPointCount(4);
 	octagon.setFillColor(sf::Color(235, 80, 70));
 	float x = static_cast<float>(foodPosition.x);
 	float y = static_cast<float>(foodPosition.y);
