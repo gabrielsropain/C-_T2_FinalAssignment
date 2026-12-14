@@ -29,8 +29,11 @@ int main()
     font.setSmooth(false);
 
     sf::Text text(font, "GAME OVER", 24);
+    sf::Text text2(font, "PRESS R TO RESTART", 16);
     text.setFillColor(sf::Color::White);
     text.setPosition({ 200.f, 200.f });
+    text2.setFillColor(sf::Color::White);
+    text2.setPosition({ 160.f, 250.f });
     
     while (window.isOpen())
     {
@@ -51,6 +54,19 @@ int main()
                 }
                 else if (keyPressed->scancode == sf::Keyboard::Scancode::Left) {
                     snake.turn(Direction::LEFT);
+                }
+            }
+
+            if (isColliding) {
+                if (const auto* keyPressed = event->getIf<sf::Event::KeyPressed>()) {
+                    if (keyPressed->scancode == sf::Keyboard::Scancode::R) {
+                        Snake newSnake;
+                        snake = newSnake;
+                        food.RandomCell(snake.body);
+                        isColliding = false;
+                        sf::Time time = dt.restart();
+                        timer = 0.0f;
+                    }
                 }
             }
 
@@ -96,6 +112,7 @@ int main()
 
         if (isColliding) {
             window.draw(text);
+            window.draw(text2);
         }
         window.display();
     }
