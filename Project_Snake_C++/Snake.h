@@ -34,5 +34,7 @@ public:
 	void Step();
 
 	void SnakePainting(sf::RenderWindow& window);
+
+	bool HitSelf();
 };
 

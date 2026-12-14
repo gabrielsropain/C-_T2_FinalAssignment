@@ -39,3 +39,15 @@ void Snake::turn(Direction newDir) {
 	askedDir = newDir;
 	
 }
+
+bool Snake::HitSelf() {
+	
+	for (int i = 1; i < body.size(); i++) {
+		if (body.front().x == body[i].x && body.front().y == body[i].y) {
+			LOG("Collision with self.");
+			return true;
+		}
+		
+	}
+	return false;
+}

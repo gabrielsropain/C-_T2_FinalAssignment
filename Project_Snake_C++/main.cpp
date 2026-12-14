@@ -54,6 +54,11 @@ int main()
                 snake.grow += 1;
                 food.RandomCell(snake.body);
             }
+            if (snake.body.front().y > GRID_H || snake.body.front().x > GRID_W || snake.body.front().x < 0 || snake.body.front().y < 0) {
+                LOG("Out of range");
+            }
+
+            bool isCollidingWithSelf = snake.HitSelf();
             timer -= TICK_SECONDS;
 
         }
