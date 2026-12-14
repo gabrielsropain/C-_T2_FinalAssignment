@@ -4,7 +4,7 @@
 void Board::BoardCreation(sf::RenderWindow& window) {
 	sf::RectangleShape rectangle({});
 	rectangle.setSize({ CELL_SIZE - CELL_GAP , CELL_SIZE - CELL_GAP });
-	rectangle.setFillColor(sf::Color::Magenta);
+	rectangle.setFillColor(sf::Color(20, 22, 28));
 
 	for (float row = 0; row < GRID_H; row++) {
 		for (float col = 0; col < GRID_W; col++) {

@@ -30,9 +30,9 @@ int main()
 
     sf::Text text(font, "GAME OVER", 24);
     sf::Text text2(font, "PRESS R TO RESTART", 16);
-    text.setFillColor(sf::Color::White);
+    text.setFillColor(sf::Color(235, 80, 70));
     text.setPosition({ 200.f, 200.f });
-    text2.setFillColor(sf::Color::White);
+    text2.setFillColor(sf::Color(235, 80, 70));
     text2.setPosition({ 160.f, 250.f });
     
     while (window.isOpen())
@@ -105,7 +105,7 @@ int main()
 
 
         //The creation of the board, the snake and others.
-        window.clear();
+        window.clear(sf::Color(45, 50, 60));
         B.BoardCreation(window);
         snake.SnakePainting(window);
         food.FoodPainting(window);
