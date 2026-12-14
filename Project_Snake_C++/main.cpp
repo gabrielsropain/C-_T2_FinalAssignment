@@ -19,6 +19,7 @@ int main()
     float timer = 0.0f;
     sf::Clock dt;
     food.RandomCell(snake.body);
+    bool isColliding = false;
     while (window.isOpen())
     {
         while (const std::optional event = window.pollEvent())
@@ -48,17 +49,26 @@ int main()
         //Update
         sf::Time time = dt.restart();
         timer += time.asSeconds();
-        if (timer >= TICK_SECONDS) {
+        if (timer >= TICK_SECONDS && isColliding != true) {
+            
             snake.Step();
+
             if (snake.body.front() == food.foodPosition ) {
                 snake.grow += 1;
                 food.RandomCell(snake.body);
             }
-            if (snake.body.front().y > GRID_H || snake.body.front().x > GRID_W || snake.body.front().x < 0 || snake.body.front().y < 0) {
+            if (snake.body.front().y > (GRID_H - 1) || snake.body.front().x > (GRID_W - 1) || snake.body.front().x < 0 || snake.body.front().y < 0) {
                 LOG("Out of range");
+                isColliding = true;
             }
 
-            bool isCollidingWithSelf = snake.HitSelf();
+            if (snake.HitSelf()) {
+                isColliding = true;
+            }
+            
+            if (isColliding) {
+                LOG("Stop the game");
+            }
             timer -= TICK_SECONDS;
 
         }

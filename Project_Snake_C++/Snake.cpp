@@ -47,7 +47,6 @@ bool Snake::HitSelf() {
 			LOG("Collision with self.");
 			return true;
 		}
-		
 	}
 	return false;
 }
